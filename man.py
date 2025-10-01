@@ -1,4 +1,4 @@
 print (20012822, "umarov abdumlik")
-print ("teami_name") 
-print ("team2_name" )
-print("team3_name")
+print ("222222",7777777) 
+print ("3333",33333 )
+print("4444",4444)
